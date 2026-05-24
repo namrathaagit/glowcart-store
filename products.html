@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>GlowCart Products</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+  <h1>🛍 GlowCart Collection</h1>
+
+  <nav>
+
+    <a href="index.html">Home</a>
+
+    <a href="products.html">Shop</a>
+
+  </nav>
+
+</header>
+
+<main>
+
+<div class="controls">
+
+  <input
+    type="text"
+    id="searchInput"
+    placeholder="Search products..."
+  >
+
+  <select id="categoryFilter">
+
+    <option value="all">
+      All Categories
+    </option>
+
+    <option value="skincare">
+      Skincare
+    </option>
+
+    <option value="fashion">
+      Fashion
+    </option>
+
+    <option value="decor">
+      Decor
+    </option>
+
+  </select>
+
+</div>
+
+<div class="top-actions">
+
+  <button id="viewCartBtn">
+    🛒 Cart (<span id="cartCount">0</span>)
+  </button>
+
+  <button id="viewWishlistBtn">
+    ❤️ Wishlist
+  </button>
+
+  <button id="viewOrdersBtn">
+    📦 Orders
+  </button>
+
+</div>
+
+<div
+  id="productContainer"
+  class="product-grid">
+</div>
+
+<div class="help-section">
+
+  <h2>Need Help?</h2>
+
+  <p>
+    📞 Customer Care: +91 98765 43210
+  </p>
+
+  <p>
+    ✉ Email: support@glowcart.com
+  </p>
+
+  <p>
+    🚚 Free delivery on orders above $50
+  </p>
+
+</div>
+
+<div id="cartSection" class="extra-section">
+
+  <h2>🛒 Cart</h2>
+
+  <ul id="cartList"></ul>
+
+</div>
+
+<div id="wishlistSection" class="extra-section">
+
+  <h2>❤️ Wishlist</h2>
+
+  <ul id="wishlistList"></ul>
+
+</div>
+
+<div id="ordersSection" class="extra-section">
+
+  <h2>📦 Previous Orders</h2>
+
+  <ul id="ordersList"></ul>
+
+</div>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
